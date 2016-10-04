@@ -20,7 +20,7 @@ Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forn
 
 |constant|value|
 |:-|:-|
-|RATE115200 | B115200|
+|RATE115200|B115200|
 
 Note: termios.h don't has B625000 and B1250000. How do I add their?
 
