@@ -9,11 +9,11 @@ this constructor setup device for ICS3 communication.
 Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forno/libics3/wiki/API-Reference#enum-baudrate).
 
 - param:
- + path: path of serial device.
- + baudrate: baud rate of serial communication.
+ + path: Path of serial device.
+ + baudrate: Baud rate of serial communication.
 - throw:
- + std::invalid_argument: fail path. ex) non tty device.
- + std::runtime_error: fail setup task. ex) not exist device or fail set termios.
+ + std::invalid_argument: Fail path. ex) Non tty device.
+ + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
 - Usage: ics::ICS3 ics("/dev/ttyS1", ics::ICS3::RATE115200);
 
 #### enum Baudrate
@@ -25,12 +25,12 @@ RATE115200|B115200
 Note: termios.h don't has B625000 and B1250000. How do I add their?
 
 ### Angle move(const ID &id, Angle angle) const;
-move a motor to angle. return now angle of it.
+Move a motor to angle. Return now angle of it.
 
 - param:
  + id: id of a servo motor.
- + angle: want position. you need create Angle instance before run this.
-- return: now angle. angle unit is the same.
+ + angle: Want position. you need create Angle instance before run this.
+- return: Now angle. angle unit is the same.
 - throw: std::runtime_error: Communication error.
 
 ## Reference from
