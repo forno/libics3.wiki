@@ -17,6 +17,7 @@ Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forn
 - Usage: ics::ICS3 ics("/dev/ttyS1", ics::ICS3::RATE115200);
 
 #### enum Baudrate
+
 |constant|value|
 |:-|:-|
 |RATE115200 | B115200|
