@@ -5,7 +5,7 @@ the namespace ics include all of this library.
 ICS3 communication interface class.
 
 ### ICS3(const char *path, Baudrate baudrate = RATE115200);
-this constructor setup path device of tty for ICS3 communication.
+this constructor setup device for ICS3 communication.
 Baudrate is enum on ics::ICS3. reference for next.
 
 - param:
