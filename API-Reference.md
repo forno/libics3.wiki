@@ -33,5 +33,5 @@ Move a motor to angle. Return now angle of it.
 - return: Now angle. angle unit is the same.
 - throw: std::runtime_error: Communication error.
 
-## Reference from
+## Reference for
 [ICS3.6 software manual](http://kondo-robot.com/w/wp-content/uploads/ICS3.5_3.6_SoftwareManual_2.pdf)
