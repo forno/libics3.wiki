@@ -6,7 +6,7 @@ ICS3 communication interface class.
 
 ### ICS3(const char *path, Baudrate baudrate = RATE115200);
 this constructor setup device for ICS3 communication.
-Baudrate is enum on ics::ICS3. reference for [More info](https://github.com/forno/libics3/wiki/API-Reference#enum-baudrate).
+Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forno/libics3/wiki/API-Reference#enum-baudrate).
 
 - param:
  + path: path of serial device.
