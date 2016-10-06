@@ -1,4 +1,4 @@
-# API Reference
+# libics3 Reference
 the namespace ics include all of this library.
 
 ## class ICS3
@@ -6,7 +6,7 @@ ICS3 communication interface class.
 
 ### ICS3(const char* path, ICSBaudrate baudrate = RATE115200);
 this constructor setup device for ICS3 communication.
-Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forno/libics3/wiki/API-Reference#enum-baudrate).
+ICSBaudrate is enum on ics::ICS3. reference for [more info](https://github.com/forno/libics3/wiki/API-Reference#enum-baudrate).
 
 - param:
  + path: Path of serial device.
@@ -16,7 +16,7 @@ Baudrate is enum on ics::ICS3. reference for [more info](https://github.com/forn
  + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
 - Usage: ics::ICS3 ics("/dev/ttyS1", ics::ICS3::RATE115200);
 
-#### enum Baudrate
+#### enum ICSBaudrate
 
 constant|value
 --------|-----
