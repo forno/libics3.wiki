@@ -14,12 +14,12 @@ ICSBaudrate is enum on ics::ICS3. reference for [more info](https://github.com/f
 - throw:
  + std::invalid_argument: Fail path. ex) Non tty device.
  + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
-- Usage: ics::ICS3 ics("/dev/ttyS1", ics::ICS3::RATE115200);
+- Usage: ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
 
 #### enum ICSBaudrate
 
 constant|value
---------|-----
+:--|:--
 RATE115200|B115200
 
 Note: termios.h don't has B625000 and B1250000. How do I add their?
