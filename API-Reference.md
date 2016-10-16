@@ -14,7 +14,10 @@ ICSBaudrate is enum on ics::ICS3. reference for [more info](https://github.com/f
 - throw:
  + std::invalid_argument: Fail path. ex) Non tty device.
  + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
-- Usage: ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
+#### Usage
+```c++
+ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
+```
 
 #### enum class ICSBaudrate
 
@@ -32,6 +35,11 @@ Move a motor to angle. Return now angle of it.
  + angle: Want position.
 - return: Now angle. angle unit is the same.
 - throw: std::runtime_error: Communication error.
+
+#### Usage
+```c++
+ics::Angle nowPos = ics.move(id, angle); // id is ID instance, angle is Angle instance
+```
 
 ## Reference for
 [ICS3.6 software manual](http://kondo-robot.com/w/wp-content/uploads/ICS3.5_3.6_SoftwareManual_2.pdf)
