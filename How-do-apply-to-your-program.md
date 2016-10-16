@@ -37,7 +37,7 @@ ics::Angle nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and 
 More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
 
 ## Compile
-You should specify `your/libics3/install/path` for compiler to find libics3.
+You should specify `-L` and `-I` options with `your/libics3/install/path` for compiler to find libics3.
 
 ```bash
 g++ -Lyour/libics3/install/path/lib -Iyour/libics3/install/path/include yourcode.cpp
