@@ -8,7 +8,7 @@
 Reference [README.md](https://github.com/forno/libics3#the-libics3)
 
 ## Include
-Your program include that code:
+Your program need that code onto top:
 
 ```c++
 #include<ics3/ics>
