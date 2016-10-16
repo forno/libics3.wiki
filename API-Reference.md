@@ -1,5 +1,5 @@
 # libics3 Reference
-the namespace ics include all of this library.
+the namespace `ics` include all of this library.
 
 ## class ICS3
 ICS3 communication interface class.
