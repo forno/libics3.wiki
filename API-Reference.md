@@ -29,7 +29,7 @@ Move a motor to angle. Return now angle of it.
 
 - param:
  + id: id of a servo motor.
- + angle: Want position. you need create Angle instance before run this.
+ + angle: Want position.
 - return: Now angle. angle unit is the same.
 - throw: std::runtime_error: Communication error.
 
