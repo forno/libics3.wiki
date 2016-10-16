@@ -16,7 +16,7 @@ ICSBaudrate is enum on ics::ICS3. reference for [more info](https://github.com/f
  + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
 - Usage: ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
 
-#### enum ICSBaudrate
+#### enum class ICSBaudrate
 
 constant|value
 :--|:--
