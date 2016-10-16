@@ -1,8 +1,8 @@
 # Usage of Apply
-1. install
-2. include
-3. use
-4. compile
+1. [install](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#install)
+2. [include](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#include)
+3. [use](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#use)
+4. [compile](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#compile)
 
 ## Install
 Reference [README.md](https://github.com/forno/libics3#the-libics3)
