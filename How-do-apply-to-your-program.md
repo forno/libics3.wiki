@@ -34,6 +34,8 @@ Use instances:
 ics::Angle nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and return now position
 ```
 
+More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
+
 ## Compile
 You should specify `your/libics3/install/path` for compiler to find libics3.
 
