@@ -39,7 +39,7 @@ Move a motor to angle. Return now angle of it.
 
 #### Usage
 ```c++
-ics::Angle nowPos = ics.move(id, angle); // id is ID instance, angle is Angle instance
+ics::Angle nowPos = ics.move(ID(1), Angle::newDegree(20)); // servo(id:1) move to 20°, return angle before moving.
 ```
 
 ## Reference for
