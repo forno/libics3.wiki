@@ -1,4 +1,4 @@
-# Usage of Apply
+# Method of apply
 1. [install](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#install)
 2. [include](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#include)
 3. [use](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#use)
