@@ -1,0 +1,42 @@
+# Usage of Apply
+1. install
+2. include
+3. use
+4. compile
+
+## Install
+Reference [README.md](https://github.com/forno/libics3#the-libics3)
+
+## Include
+Your program include that code:
+
+```c++
+#include<ics3/ics>
+```
+
+## Use
+Create ICS3 instance:
+
+```c++
+ics::ICS3 obj {"/dev/ttyUSB0", ics::ICSBaudrate::RATE115200} // Create ics object
+```
+
+Get Some Instance:
+
+```c++
+ics::ID id {1}; // servo id is 1
+ics::Angle degree {ics::Angle::newDegree(40)}; // angle of 40°
+```
+
+Use instances:
+
+```c++
+ics::Angle nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and return now position
+```
+
+## Compile
+You should specify `your/libics3/install/path` for compiler to find libics3.
+
+```bash
+g++ -Lyour/libics3/install/path/lib -Iyour/libics3/install/path/include yourcode.cpp
+```
