@@ -1,11 +1,11 @@
 # Method of apply
-1. [Install](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#install)
-2. [Include](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#include)
-3. [Use](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#use)
-4. [Compile](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#compile)
+1. [Install](#install)
+2. [Include](#include)
+3. [Use](#use)
+4. [Compile](#compile)
 
 ## Install
-Reference [README.md](https://github.com/forno/libics3#the-libics3)
+Reference [README.md](#the-libics3)
 
 ## Include
 Your program need that code onto top:
@@ -25,13 +25,13 @@ Get Some Instance:
 
 ```c++
 ics::ID id {1}; // servo id is 1
-ics::Angle degree {ics::Angle::newDegree(40)}; // angle of 40°
+auto degree = ics::Angle::newDegree(40); // angle of 40°
 ```
 
 Use instances:
 
 ```c++
-ics::Angle nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and return now position
+auto nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and return now position
 ```
 
 More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
