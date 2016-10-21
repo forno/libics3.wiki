@@ -5,7 +5,7 @@
 4. [Compile](#compile)
 
 ## Install
-Reference [README.md](#the-libics3)
+Reference [README.md](https://github.com/forno/libics3#the-libics3)
 
 ## Include
 Your program need that code onto top:
