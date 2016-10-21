@@ -1,8 +1,8 @@
 # Method of apply
-1. [install](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#install)
-2. [include](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#include)
-3. [use](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#use)
-4. [compile](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#compile)
+1. [Install](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#install)
+2. [Include](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#include)
+3. [Use](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#use)
+4. [Compile](https://github.com/forno/libics3/wiki/How-do-apply-to-your-program#compile)
 
 ## Install
 Reference [README.md](https://github.com/forno/libics3#the-libics3)
@@ -37,8 +37,18 @@ ics::Angle nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and 
 More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
 
 ## Compile
+### Hand compile
 You should specify `-L` and `-I` options with `your/libics3/install/path` for compiler to find libics3.
 
 ```bash
 g++ -Lyour/libics3/install/path/lib -Iyour/libics3/install/path/include yourcode.cpp
 ```
+
+### Cmake based compile
+You need to specify cmake -Dlibics3_DIR=$HOME/libics3/lib/cmake/libics3 to find libics3.
+
+```bash
+cmake .. -Dlibics3_DIR=$HOME/libics3/lib/cmake/libics3
+```
+
+Or, if you remove `-DCMAKE_INSTALL_PREFIX` on libics3 installation, you only do normal compile.
