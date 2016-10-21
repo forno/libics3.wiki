@@ -1,9 +1,8 @@
 # class ICS3
 the interface class of ICS3 communication.
 
-## methods
+## constructor
 - ICS3(cont char* path, Baudrate baudrate = RATE115200())
-- Angle move(const ID &id, Angle angle) const
 
 ### ICS3(const char* path, Baudrate baudrate = RATE115200())
 this constructor setup device for ICS3 communication.
@@ -17,10 +16,14 @@ this constructor setup device for ICS3 communication.
 
 #### Usage
 ```c++
-ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200());
+ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200()); // open ics3 communication
 ```
 
-After sample have `ics` without declaration. that mean ICS3 object.
+After sample have `ics` without declaration. that mean ICS3 instance.
+
+## methods
+
+- Angle move(const ID &id, Angle angle) const
 
 ### Angle move(const ID &id, Angle angle) const
 Move a motor to angle. Return now angle of it.
