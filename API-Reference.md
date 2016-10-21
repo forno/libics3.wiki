@@ -20,14 +20,6 @@ ICSBaudrate is enum on ics::ICS3. reference for [more info of ICSBaudrate](https
 ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
 ```
 
-#### enum class ICSBaudrate
-
-constant|value
-:--|:--
-RATE115200|B115200
-
-Note: termios.h don't has B625000 and B1250000. How do I add their?
-
 ### Angle move(const ID &id, Angle angle) const;
 Move a motor to angle. Return now angle of it.
 
