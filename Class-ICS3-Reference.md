@@ -20,6 +20,8 @@ this constructor setup device for ICS3 communication.
 ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200());
 ```
 
+After sample have `ics` without declaration. that mean ICS3 object.
+
 ### Angle move(const ID &id, Angle angle) const
 Move a motor to angle. Return now angle of it.
 
