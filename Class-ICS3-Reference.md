@@ -1,10 +1,12 @@
 # class ICS3
-ICS3 communication interface class.
+the interface class of ICS3 communication.
 
 ## methods
-### ICS3(const char* path, ICSBaudrate baudrate = RATE115200);
+- ICS3(cont char* path, Baudrate baudrate = RATE115200())
+- Angle move(const ID &id, Angle angle) const
+
+### ICS3(const char* path, Baudrate baudrate = RATE115200())
 this constructor setup device for ICS3 communication.
-ICSBaudrate is enum on ics::ICS3. reference for [more info of ICSBaudrate](https://github.com/forno/libics3/wiki/API-Reference#enum-class-icsbaudrate).
 
 - param:
  + path: Path of serial device.
@@ -15,19 +17,22 @@ ICSBaudrate is enum on ics::ICS3. reference for [more info of ICSBaudrate](https
 
 #### Usage
 ```c++
-ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200);
+ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200());
 ```
 
-### Angle move(const ID &id, Angle angle) const;
+### Angle move(const ID &id, Angle angle) const
 Move a motor to angle. Return now angle of it.
 
 - param:
  + id: id of a servo motor.
  + angle: Want position.
-- return: Now angle. angle unit is the same.
+- return: Now angle. angle unit is the same(param:angle).
 - throw: std::runtime_error: Communication error.
 
 #### Usage
 ```c++
-ics::Angle nowPos = ics.move(ID(1), Angle::newDegree(20)); // servo(id:1) move to 20°, return angle before moving.
+ID servoId {1};
+Angle degree = Angle::newDegree(20);
+ics::Angle nowPos = ics.move(servoId, degree); // servo(id:1) move to 20°,
+                                               // return angle before moving.
 ```
