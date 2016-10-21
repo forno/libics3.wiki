@@ -18,7 +18,7 @@ Your program need that code onto top:
 Create ICS3 instance:
 
 ```c++
-ics::ICS3 obj {"/dev/ttyUSB0", ics::ICSBaudrate::RATE115200} // Create ics object
+ics::ICS3 obj {"/dev/ttyUSB0", ics::ICSBaudrate::RATE115200()} // Create ics object
 ```
 
 Get Some Instance:
