@@ -1,10 +1,10 @@
 # Method of apply
-1. [Install](#install)
+1. [Installation](#installation)
 2. [Include](#include)
 3. [Use](#use)
 4. [Compile](#compile)
 
-## Install
+## Installation
 Reference [README.md](https://github.com/forno/libics3#the-libics3)
 
 ## Include
