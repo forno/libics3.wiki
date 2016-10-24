@@ -16,10 +16,10 @@ This constructor setup device for ICS3 communication.
 
 #### Usage
 ```c++
-ics::ICS3 ics("/dev/ttyUSB0", ics::Baudrate::RATE115200());
+ics::ICS3 ics3("/dev/ttyUSB0", ics::Baudrate::RATE115200());
 ```
 
-After sample have `ics` instance without declaration. that mean ICS3 instance.
+After sample have `ics3` instance without declaration. that mean ICS3 instance.
 
 ## methods
 
@@ -39,7 +39,7 @@ Move a motor to angle. Return now angle of it.
 ```c++
 constexpr ics::ID servoId {0};
 ics::Angle target = ics::Angle::newDegree(20);
-ics::Angle nowPos = ics.move(servoId, target); // servo(id:0) move to 20°,
+ics::Angle nowPos = ics3.move(servoId, target); // servo(id:0) move to 20°,
                                                // return degree before moving.
 ```
 
@@ -55,5 +55,5 @@ The motor get free torque, Return now angle of it.
 #### Usage
 ```c++
 constexpr ics::ID servoID {0};
-ics::Angle newPos = ics.free(servoId, ics::Angle::newDegree());
+ics::Angle newPos = ics3.free(servoId, ics::Angle::newDegree());
 // servo(id:0) get free torque, return degree before moving.
