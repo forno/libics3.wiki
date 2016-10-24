@@ -38,17 +38,11 @@ More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Refer
 
 ## Compile
 ### Hand compile
-You should specify `-L` and `-I` options with `your/libics3/install/path` for compiler to find libics3.
+You should specify `-lics3` for compiler to find libics3.
 
 ```bash
-g++ -Lyour/libics3/install/path/lib -Iyour/libics3/install/path/include yourcode.cpp
+g++ -lics3 yourcode.cpp
 ```
 
 ### Cmake based compile
-You need to specify cmake -Dlibics3_DIR=$HOME/libics3/lib/cmake/libics3 to find libics3.
-
-```bash
-cmake .. -Dlibics3_DIR=$HOME/libics3/lib/cmake/libics3
-```
-
-Or, if you remove `-DCMAKE_INSTALL_PREFIX` on libics3 installation, you only do normal compile.
+You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libic3.
