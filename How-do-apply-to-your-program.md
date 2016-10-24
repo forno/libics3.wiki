@@ -25,13 +25,14 @@ Get some Instance:
 
 ```c++
 ics::ID id {1}; // servo id is 1
-auto degree = ics::Angle::newDegree(40); // angle of 40°
+auto target = ics::Angle::newDegree(40); // angle is 40°
 ```
 
 Use instances:
 
 ```c++
-auto nowAngle = obj.move(id, degree); // the servo(id:1) move to 40° and return now position
+auto nowAngle = obj.move(id, target); // the servo(id:1) move to 40°
+                                      // and return 'now' position
 ```
 
 More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
