@@ -24,6 +24,7 @@ After sample have `ics` instance without declaration. that mean ICS3 instance.
 ## methods
 
 - Angle move(const ID& id, Angle angle) const
+- Angle free(const ID& id, Angle unit = Angle::newRadian())
 
 ### Angle move(const ID& id, Angle angle) const
 Move a motor to angle. Return now angle of it.
@@ -36,8 +37,23 @@ Move a motor to angle. Return now angle of it.
 
 #### Usage
 ```c++
-ics::ID servoId {1};
+constexpr ics::ID servoId {0};
 ics::Angle target = Angle::newDegree(20);
-ics::Angle nowPos = ics.move(servoId, target); // servo(id:1) move to 20°,
-                                               // return angle before moving.
+ics::Angle nowPos = ics.move(servoId, target); // servo(id:0) move to 20°,
+                                               // return now degree before moving.
 ```
+
+### Angle free(const ID& id, Angle unit = Angle::newRadian())
+The motor get free torque, Return now angle of it.
+
+- param:
+ + id: id of a servo motor.
+ + unit: Unit of return angle.
+- return: Now angle. angle unit is the same(param:unit)
+- throw: std::runtime_error: Communication error.
+
+#### Usage
+```c++
+constexpr ics::ID servoID {0};
+ics::Angle newPos = ics.free(servoId, ics::Angle::newDegree());
+// servo(id:0) get free torque, return now degree before moving.
