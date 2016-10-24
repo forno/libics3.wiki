@@ -36,7 +36,7 @@ auto nowAngle = obj.move(id, target); // the servo(id:1) move to 40°
                                       // and return 'now' position
 ```
 
-More infometion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
+More informetion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
 
 ## Compile
 ### Hand compile
