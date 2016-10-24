@@ -2,10 +2,10 @@
 The interface class of ICS3 communication.
 
 ## constructor
-- ICS3(cont char* path, Baudrate baudrate = RATE115200())
+- ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
 
-### ICS3(const char* path, Baudrate baudrate = RATE115200())
-this constructor setup device for ICS3 communication.
+### ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
+This constructor setup device for ICS3 communication.
 
 - param:
  + path: Path of serial device.
@@ -16,16 +16,16 @@ this constructor setup device for ICS3 communication.
 
 #### Usage
 ```c++
-ics::ICS3 ics("/dev/ttyUSB0", ics::ICSBaudrate::RATE115200()); // open ics3 communication
+ics::ICS3 ics("/dev/ttyUSB0", ics::Baudrate::RATE115200());
 ```
 
 After sample have `ics` without declaration. that mean ICS3 instance.
 
 ## methods
 
-- Angle move(const ID &id, Angle angle) const
+- Angle move(const ID& id, Angle angle) const
 
-### Angle move(const ID &id, Angle angle) const
+### Angle move(const ID& id, Angle angle) const
 Move a motor to angle. Return now angle of it.
 
 - param:
@@ -36,8 +36,8 @@ Move a motor to angle. Return now angle of it.
 
 #### Usage
 ```c++
-ID servoId {1};
-Angle degree = Angle::newDegree(20);
-ics::Angle nowPos = ics.move(servoId, degree); // servo(id:1) move to 20°,
+ics::ID servoId {1};
+ics::Angle target = Angle::newDegree(20);
+ics::Angle nowPos = ics.move(servoId, target); // servo(id:1) move to 20°,
                                                // return angle before moving.
 ```
