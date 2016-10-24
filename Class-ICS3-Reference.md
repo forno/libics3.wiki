@@ -16,7 +16,7 @@ This constructor setup device for ICS3 communication.
 
 #### Usage
 ```c++
-ics::ICS3 ics3("/dev/ttyUSB0", ics::Baudrate::RATE115200());
+ics::ICS3 ics3 {"/dev/ttyUSB0", ics::Baudrate::RATE115200()};
 ```
 
 After sample have `ics3` instance without declaration. that mean ICS3 instance.
