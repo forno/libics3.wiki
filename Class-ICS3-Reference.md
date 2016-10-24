@@ -19,7 +19,7 @@ This constructor setup device for ICS3 communication.
 ics::ICS3 ics("/dev/ttyUSB0", ics::Baudrate::RATE115200());
 ```
 
-After sample have `ics` without declaration. that mean ICS3 instance.
+After sample have `ics` instance without declaration. that mean ICS3 instance.
 
 ## methods
 
