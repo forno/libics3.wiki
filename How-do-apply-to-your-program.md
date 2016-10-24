@@ -39,11 +39,14 @@ auto nowAngle = obj.move(id, target); // the servo(id:1) move to 40°
 More informetion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
 
 ## Compile
+### CAPTION
+You must use c++11 supported compiler.
+
 ### Hand compile
 You should specify `-lics3` for compiler to find libics3.
 
 ```bash
-g++ -lics3 yourcode.cpp
+g++ -std=c++11 -lics3 yourcode.cpp
 ```
 
 ### Cmake based compile
