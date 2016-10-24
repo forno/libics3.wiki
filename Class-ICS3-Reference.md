@@ -1,5 +1,5 @@
 # class ICS3
-the interface class of ICS3 communication.
+The interface class of ICS3 communication.
 
 ## constructor
 - ICS3(cont char* path, Baudrate baudrate = RATE115200())
