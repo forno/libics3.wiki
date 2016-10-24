@@ -25,7 +25,7 @@ ics::ICS3 obj {"/dev/ttyUSB0", ics::Baudrate::RATE115200()}
 Get some Instance:
 
 ```c++
-ics::ID id {1}; // Create servo id is 1
+constexpr ics::ID id {1}; // Create servo id is 1
 auto target = ics::Angle::newDegree(40); // Create angle is 40°
 ```
 
