@@ -38,7 +38,7 @@ Move a motor to angle. Return now angle of it.
 #### Usage
 ```c++
 constexpr ics::ID servoId {0};
-ics::Angle target {ics::Angle::newDegree(20)};
+ics::Angle target = ics::Angle::newDegree(20);
 ics::Angle nowPos = ics3.move(servoId, target); // servo(id:0) move to 20°,
                                                // return degree before moving.
 ```
