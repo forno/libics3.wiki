@@ -40,7 +40,7 @@ Move a motor to angle. Return now angle of it.
 constexpr ics::ID servoId {0};
 ics::Angle target = Angle::newDegree(20);
 ics::Angle nowPos = ics.move(servoId, target); // servo(id:0) move to 20°,
-                                               // return now degree before moving.
+                                               // return degree before moving.
 ```
 
 ### Angle free(const ID& id, Angle unit = Angle::newRadian())
@@ -56,4 +56,4 @@ The motor get free torque, Return now angle of it.
 ```c++
 constexpr ics::ID servoID {0};
 ics::Angle newPos = ics.free(servoId, ics::Angle::newDegree());
-// servo(id:0) get free torque, return now degree before moving.
+// servo(id:0) get free torque, return degree before moving.
