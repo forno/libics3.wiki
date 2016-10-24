@@ -54,7 +54,8 @@ You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libic3.
 
 ## Usage of your program
 ### Mount serial device
-First, Linux need mounting device. you should mount your serial communication driver.
+First, Linux need serial communication device mounted.
+ you should mount your serial communication driver.
 
 ex of Dual USB Adapter HS)
 
