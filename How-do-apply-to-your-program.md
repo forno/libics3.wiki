@@ -51,3 +51,21 @@ g++ -std=c++11 -lics3 yourcode.cpp
 
 ### Cmake based compile
 You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libic3.
+
+## Usage of your program
+### Mount serial device
+First, Linux need mounting device. you should mount your serial communication driver.
+
+ex of Dual USB Adapter HS)
+
+```bash
+sudo modprobe ftdi-sio
+sudo chmod 666 /sys/bus/usb-serial/drivers/ftdi_sio/new_id
+echo 165c 0008 > /sys/bus/usb-serial/drivers/ftdi_sio/new_id
+```
+
+On other serial device, you change specify `165c 0008` to fit your device.
+More information: [USB adapter for Linux](http://kondo-robot.com/faq/usb-adapter-for-linux#crayon-580e38a682f1c226647475)
+
+### Run the your program
+you can run the your program!
