@@ -21,7 +21,7 @@ Create ICS3 instance:
 ics::ICS3 obj {"/dev/ttyUSB0", ics::ICSBaudrate::RATE115200()} // Create ics object
 ```
 
-Get Some Instance:
+Get some Instance:
 
 ```c++
 ics::ID id {1}; // servo id is 1
