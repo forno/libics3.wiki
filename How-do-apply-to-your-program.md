@@ -65,7 +65,7 @@ sudo chmod 666 /sys/bus/usb-serial/drivers/ftdi_sio/new_id
 echo 165c 0008 > /sys/bus/usb-serial/drivers/ftdi_sio/new_id
 ```
 
-On other serial device, you change specify `165c 0008` to fit your device.
+On other serial device, you change `165c 0008` to fit your device.
 More information: [USB adapter for Linux](http://kondo-robot.com/faq/usb-adapter-for-linux#crayon-580e38a682f1c226647475)
 
 ### Run the your program
