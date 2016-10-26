@@ -55,18 +55,10 @@ You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libic3.
 ## Usage of your program
 ### Mount serial device
 First, Linux need serial communication device mounted.
- you should mount your serial communication driver.
+you should mount your serial communication driver.
 
-ex of Dual USB Adapter HS)
-
-```bash
-sudo modprobe ftdi-sio
-sudo chmod 666 /sys/bus/usb-serial/drivers/ftdi_sio/new_id
-echo 165c 0008 > /sys/bus/usb-serial/drivers/ftdi_sio/new_id
-```
-
-On other serial device, you change `165c 0008` to fit your device.
-More information: [USB adapter for Linux](http://kondo-robot.com/faq/usb-adapter-for-linux)
+`script/setup.sh` will mount device of serial UBS adapter series.
+It is interactive shell script. You can mount a your device.
 
 ### Run the your program
 you can run the your program!
