@@ -124,5 +124,5 @@ Set EEPROM to a motor.
 constexpr ics::ID id {0};
 // ics::Baudrate new_rom; // cannot compile this line.
 // you cannot create ics::EepRom. you get ics::EepRom only by ICS3::getRom.
-ics3.setRom(id, new_rom); // set EEPROM data to the motor(id:0). new_rom is EepRom instance.
+ics3.setRom(id, new_rom); // set EEPROM data to the motor(id:0).
 ```
