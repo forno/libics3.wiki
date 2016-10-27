@@ -18,15 +18,15 @@ Your program need that code onto top:
 Create ICS3 instance:
 
 ```c++
-ics::ICS3 obj {"/dev/ttyUSB0", ics::Baudrate::RATE115200()}
-// Create ics instance to complete setting of communication
+ics::ICS3 ics3 {"/dev/ttyUSB0", ics::Baudrate::RATE115200()}
+// Create ICS3 instance to complete setting of communication
 ```
 
 Get some Instance:
 
 ```c++
-constexpr ics::ID id {1}; // Create servo id is 1
-auto target = ics::Angle::newDegree(40); // Create angle is 40°
+constexpr ics::ID id {1}; // Create servo ID is 1
+auto target = ics::Angle::newDegree(40); // Create Angle is 40°
 ```
 
 Use instances:
