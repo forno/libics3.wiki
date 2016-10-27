@@ -1,7 +1,7 @@
-# class ICS3
+# Class ICS3
 The interface class of ICS3 communication.
 
-## constructor
+## Constructor
 - ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
 
 ### ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
@@ -22,7 +22,7 @@ ics::ICS3 ics3 {"/dev/ttyUSB0", my_baudrate}; // open and setup "/dev/ttyUSB0"
 
 After sample have `ics3` instance without declaration. that mean ICS3 instance.
 
-## methods
+## Methods
 - Angle move(const ID& id, Angle angle)
 - Angle free(const ID& id, Angle unit = Angle::newRadian())
 - Parameter get(const ID&, Parameter)
