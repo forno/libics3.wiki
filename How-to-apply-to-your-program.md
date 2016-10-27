@@ -32,8 +32,8 @@ auto target = ics::Angle::newDegree(40); // Create Angle is 40°
 Use instances:
 
 ```c++
-auto nowAngle = obj.move(id, target); // the servo(id:1) move to 40°
-                                      // and return 'now' position
+auto now_degree = obj.move(id, target); // the servo(id:1) move to 40°
+                                        // and return "now" position
 ```
 
 More informetion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
@@ -43,7 +43,7 @@ More informetion: [API Reference](https://github.com/forno/libics3/wiki/API-Refe
 You must use c++11 supported compiler.
 
 ### Hand compile
-You should specify `-lics3` for compiler to find libics3.
+You should compile with `-lics3`.
 
 ```bash
 g++ -std=c++11 -lics3 yourcode.cpp
