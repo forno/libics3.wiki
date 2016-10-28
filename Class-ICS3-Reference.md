@@ -123,6 +123,6 @@ Set EEPROM to a motor.
 ```c++
 constexpr ics::ID id {0};
 // ics::Baudrate new_rom; // cannot compile this line.
-// you cannot create ics::EepRom. you get ics::EepRom only by ICS3::getRom.
+// you cannot create ics::EepRom. you get EepRom only by ICS3::getRom.
 ics3.setRom(id, new_rom); // set EEPROM data to the motor(id:0).
 ```
