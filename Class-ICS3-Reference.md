@@ -20,7 +20,7 @@ constexpr auto my_baudrate = ics::Baudrate::RATE115200();
 ics::ICS3 ics3 {"/dev/ttyUSB0", my_baudrate}; // open and setup "/dev/ttyUSB0"
 ```
 
-After sample have `ics3` instance without declaration. that mean ICS3 instance.
+Samples have `ics3` instance without declaration. that mean ICS3 instance.
 
 ## Methods
 - Angle move(const ID& id, Angle angle)
