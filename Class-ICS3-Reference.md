@@ -25,7 +25,7 @@ After sample have `ics3` instance without declaration. that mean ICS3 instance.
 ## Methods
 - Angle move(const ID& id, Angle angle)
 - Angle free(const ID& id, Angle unit = Angle::newRadian())
-- Parameter get(const ID& id, Parameter type)
+- Parameter get(const ID& id, const Parameter& type)
 - void set(const ID& id, const Parameter& param)
 - EepRom getRom(const ID& id)
 - void setRom(const ID& id, const EepRom& rom)
@@ -67,7 +67,7 @@ auto new_pos = ics3.free(servoId, my_unit);
 // The motor(id:0) get free torque, return degree before moving.
 ```
 
-### Parameter get(const ID& id, Parameter type)
+### Parameter get(const ID& id, const Parameter& type)
 The motor give you parameter.
 
 - param:
