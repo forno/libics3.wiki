@@ -3,6 +3,7 @@
 2. [Include](#include)
 3. [Use](#use)
 4. [Compile](#compile)
+5. [Usage of your program](#usage-of-your-program)
 
 ## Installation
 Reference [README.md](https://github.com/forno/libics3#the-libics3)
