@@ -16,7 +16,7 @@ This constructor setup device for ICS3 communication.
 
 #### Usage
 ```c++
-constexpr ics::Baudrate my_baudrate {ics::Baudrate::RATE115200()};
+constexpr auto my_baudrate = ics::Baudrate::RATE115200();
 ics::ICS3 ics3 {"/dev/ttyUSB0", my_baudrate}; // open and setup "/dev/ttyUSB0"
 ```
 
@@ -25,10 +25,12 @@ After sample have `ics3` instance without declaration. that mean ICS3 instance.
 ## Methods
 - Angle move(const ID& id, Angle angle)
 - Angle free(const ID& id, Angle unit = Angle::newRadian())
-- Parameter get(const ID&, Parameter)
-- void set(const ID&, const Parameter&)
-- EepRom getRom(const ID&)
-- void setRom(const ID&, const EepRom&)
+- Parameter get(const ID& id, Parameter type)
+- void set(const ID& id, const Parameter& param)
+- EepRom getRom(const ID& id)
+- void setRom(const ID& id, const EepRom& rom)
+- ID getID()
+- void setID(const ID& id)
 
 
 ### Angle move(const ID& id, Angle angle)
@@ -43,9 +45,9 @@ Move a motor to angle. Return now angle of it.
 #### Usage
 ```c++
 constexpr ics::ID servoId {0};
-ics::Angle target {ics::Angle::newDegree(20)};
-ics::Angle now_pos {ics3.move(servoId, target)}; // servo(id:0) move to 20°,
-                                                 // return degree before moving.
+auto target = ics::Angle::newDegree(20); // can take constexpr
+auto now_pos = ics3.move(servoId, target); // servo(id:0) move to 20°,
+                                           // return degree before moving.
 ```
 
 ### Angle free(const ID& id, Angle unit = Angle::newRadian())
@@ -60,8 +62,8 @@ The motor get free torque, Return now angle of it.
 #### Usage
 ```c++
 constexpr ics::ID servoID {0};
-constexpr ics::Angle my_unit {ics::Angle::newDegree()};
-ics::Angle new_pos {ics3.free(servoId, my_unit)};
+constexpr auto my_unit = ics::Angle::newDegree();
+auto new_pos = ics3.free(servoId, my_unit);
 // The motor(id:0) get free torque, return degree before moving.
 ```
 
@@ -77,8 +79,8 @@ The motor give you parameter.
 #### Usage
 ```c++
 constexpr ics::ID id {0};
-constexpr ics::Parameter specify {ics::Parameter::stretch()};
-ics::Parameter now_stretch {ics3.get(id, specify)};
+constexpr auto specify = ics::Parameter::stretch();
+auto now_stretch = ics3.get(id, specify);
 // get stretch parameter on the motor(id:0)
 ```
 
@@ -93,7 +95,7 @@ Set Parameter to a motor.
 #### Usage
 ```c++
 constexpr ics::ID id {0};
-ics::Parameter new_stretch {ics::Parameter::stretch(35)};
+auto new_stretch = ics::Parameter::stretch(35); // can take constexpr
 ics3.set(id, new_stretch); // set 35 to stretch parameter on the motor(id:0)
 ```
 
@@ -108,7 +110,7 @@ The motor return EEPROM data.
 #### Usage
 ```c++
 constexpr ics::ID id {0};
-ics::EepRom {ics3.getRom(id)}; // get EEPROM data on the motor(id:0)
+auto rom = ics3.getRom(id); // get EEPROM data on the motor(id:0)
 ```
 
 ### void setRom(const ID& id, const EepRom& rom)
@@ -125,4 +127,30 @@ constexpr ics::ID id {0};
 // ics::Baudrate new_rom; // cannot compile this line.
 // you cannot create ics::EepRom. you get EepRom only by ICS3::getRom.
 ics3.setRom(id, new_rom); // set EEPROM data to the motor(id:0).
+```
+
+### ID getID()
+The motor return ID.
+**この関数を実行するとき,必ずモータを一つだけ繋いでください.**
+
+- return: the motor's ID.
+- throw: std::runtime_error: Communication error.
+
+#### Usage
+```c++
+auto id = ics3.getID(); // get motor's ID
+```
+
+### void setID(const ID& id)
+Set ID to the motor.
+**この関数を実行するとき,必ずモータを一つだけ繋いでください.**
+
+- param:
+ + id: new ID.
+- throw: std::runtime_error: Communication error.
+
+#### Usage
+```c++
+constexpr ics::ID newID {20};
+ics3.setID(newID);
 ```
