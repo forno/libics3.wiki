@@ -1,5 +1,5 @@
 # Class Angle
-The Angle class for any unit for ICS3.
+The Angle class for any unit on ICS3.
 
 ## Constructor
 Nothing. but you can take factory function.
