@@ -43,16 +43,21 @@ auto new_radian = ics::Angle::newRadian(1.0/2.0*ics::Angle::PI);
 method of get new Angle instance of any unit.
 
 - patam:
- + rawCalibration: Calibration for communication data. ex) 800/27 by 3500 is -135[deg], 7500 is 0[deg], 11500 is 135[deg] on degree.
+ + rawCalibration: Calibration for communication data.
  + radian: angle of initialization on same calibration.
 - return: Angle instance
 - throw:
  + std::out_of_range: raw data must be between 3500 to 11500.
 
+#### Caption
+The motor can take angles that must be bigger than -135[deg] and smaller than 135[deg].
+On raw data, -135[deg] is 3500, 0[deg] is 7500 and 135[deg] is 11500.
+On Degree, calibration is 800.0/27.0.
+
 #### Usage
 ```c++
 auto new_raw_angle = ics::Angle::newCalibration(1, 2000);
-// angle is 2000[raw data]. (but angle auto add 7500). 2000[raw data] mean 67.5[deg].
+// raw data is 9500. 2000[raw data] mean 67.5[deg].
 ```
 
 ### Angle newSameUnit(const Angle& unit, double angle = 0.0)
