@@ -35,8 +35,8 @@ method of get new Angle instance of radian.
 
 #### Usage
 ```c++
-auto new_radian = ics::Angle::newRadian(1.0/2.0*ics::Angle::PI);
-// angle is (1/2)(pi)[rad]
+auto new_radian = ics::Angle::newRadian(ics::Angle::PI/2.0);
+// angle is pi/2[rad]
 ```
 
 ### Angle newCalibration(double rawCalibration, double angle = 0.0)
