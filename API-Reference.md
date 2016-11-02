@@ -7,7 +7,7 @@ interface class of ICS3.x communication.
 
 ## class ID
 number check class.
-[Class ID Reference]https://github.com/forno/libics3/wiki/Class-ID-Reference
+[Class ID Reference](https://github.com/forno/libics3/wiki/Class-ID-Reference)
 
 ## class Angle
 The Angle class for any unit on ICS3.
