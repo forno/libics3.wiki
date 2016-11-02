@@ -119,7 +119,7 @@ get angle on unit.
 #### Usage
 ```c++
 constexpr auto degree = ics::Angle::newDegree(70); // create 70[deg]
-double angle = degree; // angle is 70.
+double angle {degree}; // angle is 70.
 auto angle2 = static_cast<double>(degree); // you can this.
 ```
 
