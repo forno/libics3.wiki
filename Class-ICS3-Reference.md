@@ -2,9 +2,9 @@
 The interface class of ICS3 communication.
 
 ## Constructor
-- ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
+- explicit ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
 
-### ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
+### explicit ICS3(const std::string& path, const Baudrate& baudrate = RATE115200())
 This constructor setup device for ICS3 communication.
 
 - param:
