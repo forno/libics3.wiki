@@ -84,7 +84,7 @@ auto new_degree = ics::Angle::newSameUnit(unit, -50); // angle is -50[deg]
 ### Angle& operator=(const Angle&) noexcept
 Copy operator= copy **only data**. Don't effect to unit.
 
-#### Sample
+#### Example
 ```c++
 auto degree = ics::Angle::newDegree(50); // create 50[deg]
 constexpr auto radian = ics::Angle::newRadian(ics::Angle::PI / 6.0); // create pi/6[rad]
