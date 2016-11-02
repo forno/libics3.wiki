@@ -5,7 +5,7 @@ The check a number class
 constexpr ID(uint8_t id)
 
 ### constexpr ID(uint8_t id)
-check valid id. this constructor is non explicit. this class only do is check number.
+this constructor check valid id. this constructor is non explicit. this class only do is check number.
 
 - param:
  + id: the motor's ID
@@ -40,6 +40,6 @@ cast to uint8_t. return num is constructor argument.
 #### Usage
 ```c++
 constexpr ics::ID id {2};
-uint8_t idNumber {id}; // idNumber is 20
+uint8_t idNumber {id}; // idNumber is 2
 auto idNumber2 = static_cast<uint8_t>(id); // you can take this
 ```
