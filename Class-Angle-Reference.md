@@ -173,6 +173,6 @@ set raw data of communication.
 
 #### Usage
 ```c++
-auto degree = ics::Angle::newRadian(); // create radian
+auto degree = ics::Angle::newDegree(); // create degree
 degree.setRaw(9500); // degree's angle is 67.5[deg]
 ```
