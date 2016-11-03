@@ -49,7 +49,7 @@ method of get new Angle instance of any unit.
 - throw:
  + std::out_of_range: raw data must be between 3500 to 11500.
 
-#### Caption
+#### Caution
 The motor can take angles that must be bigger than -135[deg] and smaller than 135[deg].
 On raw data, -135[deg] is 3500, 0[deg] is 7500 and 135[deg] is 11500.
 
