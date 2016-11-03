@@ -40,7 +40,7 @@ auto now_degree = obj.move(id, target); // the servo(id:1) move to 40°
 More informetion: [API Reference](https://github.com/forno/libics3/wiki/API-Reference)
 
 ## Compile
-### CAPTION
+### Caution
 You must use c++11 supported compiler.
 
 ### Hand compile
