@@ -51,7 +51,7 @@ g++ -std=c++11 -lics3 yourcode.cpp
 ```
 
 ### Cmake based compile
-You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libic3.
+You should specify `ics3` on `TARGET_LINK_LIBRARYS` for compiler to find libics3.
 
 ## Usage of your program
 ### Mount serial device
