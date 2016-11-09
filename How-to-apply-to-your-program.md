@@ -33,7 +33,7 @@ auto target = ics::Angle::newDegree(40); // Create Angle is 40°
 Use instances:
 
 ```c++
-auto now_degree = obj.move(id, target); // the servo(id:1) move to 40°
+auto now_degree = ics3.move(id, target); // the servo(id:1) move to 40°
                                         // and return "now" position
 ```
 
