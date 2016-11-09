@@ -61,5 +61,26 @@ you should mount your serial communication driver.
 `script/setup.sh` will mount device of serial UBS adapter series.
 It is interactive shell script. You can mount a your device.
 
+#### example
+```bash
+$ sh script/setup.sh
+Please select your device
+1. ICS USB ADAPTER
+2. SERIAL USB ADAPTER
+3~5: nothing
+6. ICS USB ADAPTER HS
+7. SERIAL USB ADAPTER HS
+8. DUAl USB ADAPTER HS
+> 
+```
+
+If you have DUAL USB ADAPTER HS and you want use it...
+
+```bash
+> 8<Enter>
+```
+
+`setup.sh` mount your device.
+
 ### Run the your program
 you can run the your program!
