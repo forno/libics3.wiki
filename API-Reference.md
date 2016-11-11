@@ -6,7 +6,7 @@ interface class of ICS3.x communication.
 [Class ICS3 Reference](https://github.com/forno/libics3/wiki/Class-ICS3-Reference)
 
 ## class ID
-number check class.
+class of specify a servo's id.
 [Class ID Reference](https://github.com/forno/libics3/wiki/Class-ID-Reference)
 
 ## class Angle
