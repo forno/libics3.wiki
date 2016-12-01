@@ -159,7 +159,7 @@ get raw data of communication.
 
 #### Usage
 ```c++
-constexpr auto degree = ics::Angle::newDegree(67.5); // create 70[deg]
+constexpr auto degree = ics::Angle::newDegree(67.5); // create 67.5[deg]
 auto raw_data = degree.getRaw(); // raw_data is 9500
 ```
 
