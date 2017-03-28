@@ -8,11 +8,11 @@ The interface class of ICS3 communication.
 This constructor setup device for ICS3 communication.
 
 - param:
- + path: Path of serial device.
- + baudrate: Baud rate of serial communication.
+  + path: Path of serial device.
+  + baudrate: Baud rate of serial communication.
 - throw:
- + std::invalid_argument: Fail path. ex) Non tty device.
- + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
+  + std::invalid_argument: Fail path. ex) Non tty device.
+  + std::runtime_error: Fail setup task. ex) Not exist device or fail set termios.
 
 #### Usage
 ```c++
@@ -37,8 +37,8 @@ Samples have `ics3` instance without declaration. that mean ICS3 instance.
 Move a motor to angle. Return now angle of it.
 
 - param:
- + id: id of a servo motor.
- + angle: Want position.
+  + id: id of a servo motor.
+  + angle: Want position.
 - return: Now angle. angle unit is the same(param:angle).
 - throw: std::runtime_error: Communication error.
 
@@ -54,8 +54,8 @@ auto now_pos = ics3.move(servoId, target); // servo(id:0) move to 20°,
 The motor get free torque, Return now angle of it.
 
 - param:
- + id: id of a servo motor.
- + unit: Unit of return angle.
+  + id: id of a servo motor.
+  + unit: Unit of return angle.
 - return: Now angle. angle unit is the same(param:unit)
 - throw: std::runtime_error: Communication error.
 
@@ -71,8 +71,8 @@ auto new_pos = ics3.free(servoId, my_unit);
 The motor give you parameter.
 
 - param:
- + id: id of a servo motor.
- + type: Parameter type that is your want it.
+  + id: id of a servo motor.
+  + type: Parameter type that is your want it.
 - return: Now parameter data.
 - throw: std::runtime_error: Communication error.
 
@@ -88,8 +88,8 @@ auto now_stretch = ics3.get(id, specify);
 Set Parameter to a motor.
 
 - param:
- + id: id of a servo motor.
- + param: value of new setting.
+  + id: id of a servo motor.
+  + param: value of new setting.
 - throw: std::runtime_error: Communication error.
 
 #### Usage
@@ -103,7 +103,7 @@ ics3.set(id, new_stretch); // set 35 to stretch parameter on the motor(id:0)
 The motor return EEPROM data.
 
 - param:
- + id: id of a servo motor.
+  + id: id of a servo motor.
 - return: EEPROM data of the motor.
 - throw: std::runtime_error: Communication error.
 
@@ -117,8 +117,8 @@ auto rom = ics3.getRom(id); // get EEPROM data on the motor(id:0)
 Set EEPROM to a motor.
 
 - param:
- + id: id of a servo motor.
- + rom: new EEPROM data of the motor.
+  + id: id of a servo motor.
+  + rom: new EEPROM data of the motor.
 - throw: std::runtime_error: Communication error.
 
 #### Usage
@@ -146,7 +146,7 @@ Set ID to the motor.
 **この関数を実行するとき,必ずモータを一つだけ繋いでください.**
 
 - param:
- + id: new ID.
+  + id: new ID.
 - throw: std::runtime_error: Communication error.
 
 #### Usage
